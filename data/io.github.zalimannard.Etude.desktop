@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Этюд
+Comment=Репетиции на цифровом пианино по MIDI-файлам
+Exec=etude-piano %F
+Icon=io.github.zalimannard.Etude
+StartupWMClass=io.github.zalimannard.Etude
+Categories=AudioVideo;Audio;Music;
+Keywords=пианино;фортепиано;ноты;репетиция;MIDI;piano;
+MimeType=audio/midi;audio/x-midi;
+StartupNotify=true
